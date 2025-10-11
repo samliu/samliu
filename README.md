@@ -6,5 +6,5 @@
 angler extraordinare
 
 * 🎣 See my fishing lifelist [here](https://github.com/samliu/lifelist)
-* 📈 Co-founder @ Post Perception
+* 📈 Founder at Scale Invariant (scaleinvariant.ai)
 * 🚙 Previously @ Waymo Perception, 🕵️‍♂️ Google Counter-Abuse
