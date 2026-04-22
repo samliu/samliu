@@ -6,5 +6,5 @@
 angler extraordinare
 
 * 🎣 See my fishing lifelist [here](https://github.com/samliu/lifelist)
-* 📈 Founder at Scale Invariant (scaleinvariant.ai)
+* 📈 Co-founder at WorkForge (workforge.ai)
 * 🚙 Previously @ Waymo Perception, 🕵️‍♂️ Google Counter-Abuse
