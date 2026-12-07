@@ -6,4 +6,4 @@
 angler extraordinare
 
 * 🎣 See my fishing lifelist [here](https://github.com/samliu/lifelist)
-* 🚙 Previously Founder Fellow @ SPC, Waymo Perception, 🕵️‍♂️ Google Counter-Abuse, Intern at Mozilla
+* 🚙 Previously Founder Fellow @ SPC, Waymo Perception, 🕵️‍♂️ Google Counter-Abuse
