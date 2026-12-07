@@ -6,5 +6,4 @@
 angler extraordinare
 
 * 🎣 See my fishing lifelist [here](https://github.com/samliu/lifelist)
-* 📈 Co-founder at WorkForge (workforge.ai)
 * 🚙 Previously @ Waymo Perception, 🕵️‍♂️ Google Counter-Abuse
