@@ -5,6 +5,6 @@
 
 angler extraordinare
 
-* MTS @ SafeWorld.ai
+* building safer robots
 * 🎣 See my fishing lifelist [here](https://github.com/samliu/lifelist)
 * 🚙 Previously Founder Fellow @ SPC, Waymo Perception, 🕵️‍♂️ Google Counter-Abuse
